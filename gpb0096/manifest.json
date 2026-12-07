@@ -3,15 +3,15 @@
   "channel": "stable",
   "project": "GPB0096",
   "board": "SCH0096P_R1",
-  "version": "0.8.4",
+  "version": "0.8.5",
   "supported_display_models": [
     "DEPG0579RYS683F15HP",
     "DEPG1248RWU790F5"
   ],
   "firmware": {
-    "url": "https://raw.githubusercontent.com/intec-xy/ota/gpb0075/gpb0096/releases/0.8.4/firmware.bin",
-    "size": 1600688,
-    "sha256": "78937d0556515db4b3d04f63a3a8afe5da3c9d7c0f14271727d1f87f172ca701"
+    "url": "https://raw.githubusercontent.com/intec-xy/ota/gpb0075/gpb0096/releases/0.8.5/firmware.bin",
+    "size": 1608992,
+    "sha256": "148c184dde0d2be55391ad6a9d2156e2b5095d6fa43406af0d67a9fc37d2366a"
   },
   "release_notes": "NIL"
 }
